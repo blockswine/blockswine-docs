@@ -22,8 +22,6 @@ BlocksWine public documentation &amp; protocol specs — non-profit origin custo
 
 BlocksWine uses credits strictly as a **technical unit of capacity and *spam* prevention**, not as a speculative financial asset or artificially scarce token:
 
-- **Starter Allocation:** Upon verified onboarding or joining a pilot, each participant receives enough credits to test the system (register a test bottle, post tasting notes, or explore maps).
-- **Write-Based Consumption:** Actions such as issuing custody records, transferring stewardship, or posting to the community board consume credits; after prolonged inactivity (e.g., 26 weeks), idle balances are gently adjusted to free up network capacity.
 - **Resource Allocation:** Auditable **public infrastructure costs** (servers, nodes, storage, domains, and open-source maintenance) are covered first; the net surplus (`Revenue - Public Costs`) goes entirely to the **Open Research Fund**.
 
 ---
